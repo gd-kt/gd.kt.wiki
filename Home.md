@@ -1,4 +1,3 @@
-Welcome to the gd.kt wiki!
+`gd.kt`'s docs are available on Github Pages: https://gd-kt.github.io/docs/
 
-> [!NOTE]
-> The docs for `gd.kt` are not done yet.
+Docs source code: https://github.com/gd-kt/docs
